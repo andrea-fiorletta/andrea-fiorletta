@@ -130,7 +130,7 @@ export const AndreaFiorletta = {
 
 | Project | Stack | Description | Status |
 | :--- | :--- | :--- | :---: |
-| **`rag-tenant-guard`** | `Python` `pgvector` `Pytest` | Strict cross-tenant isolation & PII redaction boundary layer for multi-tenant RAG pipelines | `In Progress` |
+| **`rag-tenant-guard`** | `Python` `pgvector` `Pytest` | Strict cross-tenant isolation & PII redaction boundary layer for multi-tenant RAG pipelines | `release v0.1.0` |
 | **`data-reconciler-cli`** | `Rust` `Python` `CLI` | High-speed deterministic CSV/JSONL schema validator, deduplicator & migration reconciler | `Planned` |
 | **`llm-guardrail-bench`** | `Python` `CI` `JSON/MD` | Automated prompt-injection resilience & structured-output verification harness | `Planned` |
 
